@@ -1,6 +1,6 @@
 # Languages
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Edylmorgul)](https://github.com/stats-organization/github-stats-extended)
+![MostUsedlanguages](https://github-stats-extended.vercel.app/api/top-langs/?username=Edylmorgul&layout=compact&langs_count=8&theme=radical&locale=fr)
 
 
 
